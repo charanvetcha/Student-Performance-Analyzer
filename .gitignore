@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+students.db
+student_report.csv
+.venv/
+venv/
+.env
